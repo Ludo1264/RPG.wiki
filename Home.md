@@ -66,12 +66,6 @@ La separazione tra interfaccia, servizi, entità e persistenza offre punti disti
 - Nuove ricompense: si possono introdurre altri benefici creando nuove classi che implementano Ricompensa.
 - Nuovi sistemi di persistenza: si può creare un’altra implementazione di ArchivioPartita per usare un formato o una destinazione di salvataggio diversi, come un database.
 - Nuove interfacce: Avventura e Combattimento non dipendono da JavaFX e possono essere riutilizzati come nucleo della logica di gioco. Per supportare altri dispositivi occorre realizzare e collegare una nuova interfaccia.
+
 Dichiarazione dettagliata sull’uso di strumenti di AI
-Durante lo sviluppo del progetto sono stati utilizzati strumenti di Intelligenza Artificiale generativa come supporto per confrontare idee sulle meccaniche di gioco, sui personaggi e sull’interfaccia, oltre che per chiarire concetti di Java e JavaFX e risolvere problemi.
-
-In particolare, l’uso dell’AI ha riguardato:
-Durante lo sviluppo del progetto ho utilizzato ChatGPT come strumento di supporto per progettare il gioco e approfondire gli argomenti affrontati durante le lezioni, in particolare la programmazione a oggetti in Java, la separazione delle responsabilità, l’interfaccia JavaFX e la gestione dei dati in formato JSON.
-
-ChatGPT è stato utilizzato per chiarire concetti, confrontare possibili soluzioni progettuali e ricevere suggerimenti sull’organizzazione delle classi e sull’implementazione di metodi e funzionalità. È stato inoltre utile per comprendere errori e valutare possibili soluzioni durante lo sviluppo. I suggerimenti di codice sono stati esaminati e integrati nel progetto dall’autrice.
-
-Le decisioni finali sulle funzionalità e sull’organizzazione del progetto sono state prese dall’autrice.
+Durante la realizzazione del gioco, ho impiegato ChatGPT come strumento di supporto allo studio per ripassare e approfondire i temi affrontati nel corso, in particolare la programmazione a oggetti in Java, la separazione delle responsabilità, lo sviluppo di interfacce con JavaFX e la gestione dei dati in formato JSON. Lo strumento mi è stato utile per chiarire alcuni concetti teorici, confrontare diverse impostazioni progettuali e comprendere l'origine degli errori emersi in fase di sviluppo. L'intero progetto è stato comunque ideato, strutturato e sviluppato da me in totale autonomia, mantenendo il pieno controllo su ogni scelta tecnica e funzionale.

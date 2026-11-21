@@ -1,6 +1,6 @@
 La Torre dei Tre Sigilli — Documentazione di Progetto
 Descrizione generale
-La Torre dei Tre Sigilli è un gioco di ruolo a turni realizzato in Java 25 con interfaccia grafica JavaFX. Il giocatore crea un eroe scegliendo un nome e una classe, Guerriero o Mago, poi affronta in sequenza Goblin, Scheletro e il boss finale.
+La Torre dei Tre Sigilli è un gioco di ruolo a turni realizzato in Java 21 con interfaccia grafica JavaFX. Il giocatore crea un eroe scegliendo un nome e una classe, Guerriero o Mago, poi affronta in sequenza Goblin, Scheletro e il boss finale.
 
 Durante i combattimenti l’eroe attacca per primo. Se il nemico sopravvive, contrattacca. Sconfiggere un nemico assegna punti esperienza e, raggiunta la soglia prevista, l’eroe sale di livello. Alcune vittorie assegnano anche una ricompensa.
 

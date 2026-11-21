@@ -1,5 +1,5 @@
-La Torre dei Tre Sigilli — Documentazione di Progetto
-Descrizione generale
+### La Torre dei Tre Sigilli — Documentazione di Progetto
+# Descrizione generale
 La Torre dei Tre Sigilli è un gioco di ruolo a turni realizzato in Java 21 con interfaccia grafica JavaFX. Il giocatore crea un eroe scegliendo un nome e una classe, Guerriero o Mago, poi affronta in sequenza Goblin, Scheletro e il boss finale.
 
 Durante i combattimenti l’eroe attacca per primo. Se il nemico sopravvive, contrattacca. Sconfiggere un nemico assegna punti esperienza e, raggiunta la soglia prevista, l’eroe sale di livello. Alcune vittorie assegnano anche una ricompensa.
@@ -17,7 +17,8 @@ Il Guerriero inizia con 100 punti vita e 15 punti di attacco; il Mago con 70 pun
 - Goblin: 45 punti vita, 8 danni e 50 XP.
 - Scheletro: 75 punti vita, 13 danni e 70 XP.
 - Boss: 130 punti vita, 18 danni e 100 XP.
-Organizzazione e responsabilità delle classi
+
+# Organizzazione e responsabilità delle classi
 Le classi Java appartengono al package principale it.unicam.cs.mpgc.rpg126415 e ai suoi sottopackage.
 Package it.unicam.cs.mpgc.rpg126415
 - Main è il punto di ingresso dell’applicazione JavaFX. Inizializza la scena principale e avvia l’interfaccia grafica.
@@ -42,7 +43,7 @@ Package it.unicam.cs.mpgc.rpg126415.ui
 - VistaPrincipale costruisce e aggiorna le schermate JavaFX, mostra le informazioni della partita e collega i pulsanti alle azioni del controller.
 Avvio dell’applicazione
 Main è il punto di avvio dell’applicazione. Crea l’archivio JSON, il controller e la vista principale, quindi mostra la finestra JavaFX.
-Avvio del progetto
+# Avvio del progetto
 Il progetto richiede Java 21 e include Gradle Wrapper.
 
 Su Linux o macOS, per compilare ed eseguire:
@@ -51,7 +52,8 @@ Su Linux o macOS, per compilare ed eseguire:
 Su Windows PowerShell:
 .\gradlew.bat build
 .\gradlew.bat run
-Organizzazione dei dati e persistenza
+
+# Organizzazione dei dati e persistenza
 La persistenza è gestita dall’interfaccia ArchivioPartita e dalla sua implementazione ArchivioPartitaJson. Il file viene salvato nel percorso salvataggi/partita.json, relativo alla directory da cui viene eseguita l’applicazione.
 
 SalvataggioDati contiene il tipo e il nome dell’eroe, i suoi punti vita massimi e attuali, il danno base, il livello, gli XP e l’indice dell’incontro corrente. Quando si carica il file, ArchivioPartitaJson ricrea l’eroe e l’avventura a partire da questi dati.
@@ -67,5 +69,5 @@ La separazione tra interfaccia, servizi, entità e persistenza offre punti disti
 - Nuovi sistemi di persistenza: si può creare un’altra implementazione di ArchivioPartita per usare un formato o una destinazione di salvataggio diversi, come un database.
 - Nuove interfacce: Avventura e Combattimento non dipendono da JavaFX e possono essere riutilizzati come nucleo della logica di gioco. Per supportare altri dispositivi occorre realizzare e collegare una nuova interfaccia.
 
-Dichiarazione dettagliata sull’uso di strumenti di AI
+# Dichiarazione dettagliata sull’uso di strumenti di AI
 Durante la realizzazione del gioco, ho impiegato ChatGPT come strumento di supporto allo studio per ripassare e approfondire i temi affrontati nel corso, in particolare la programmazione a oggetti in Java, la separazione delle responsabilità, lo sviluppo di interfacce con JavaFX e la gestione dei dati in formato JSON. Lo strumento mi è stato utile per chiarire alcuni concetti teorici, confrontare diverse impostazioni progettuali e comprendere l'origine degli errori emersi in fase di sviluppo. L'intero progetto è stato comunque ideato, strutturato e sviluppato da me in totale autonomia, mantenendo il pieno controllo su ogni scelta tecnica e funzionale.
